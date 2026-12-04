@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English for the Profession · ENG 1000 · UPHSD Molino</title>
+<meta name="description" content="Course website for ENG 1000 English for the Profession, 2nd Semester AY 2026–2027, University of Perpetual Help System DALTA – Molino Campus.">
+<meta property="og:title" content="English for the Profession · ENG 1000">
+<meta property="og:description" content="Professional English for future allied health and engineering professionals. UPHSD Molino, 2nd Semester AY 2026–2027.">
+<meta property="og:image" content="assets/hero-sm.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#5c0f1c;--plum-2:#74182a;--ink:#241517;--muted:#6a5759;--paper:#fff;--card:#fff;--line:#e7d8d6;
+  --marigold:#f2b705;--tint:#f8efee;--gold-soft:#fdf1cf;
+  --display:"Public Sans",system-ui,sans-serif;--head:"Source Serif 4",Georgia,serif;--body:"Source Serif 4",Georgia,serif;--r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.012em}
+p{margin:0 0 1em}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--marigold);color:var(--plum);padding:8px 14px;border-radius:8px;font-family:var(--display);font-weight:700;z-index:50}
+.skip:focus{left:8px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(92,15,28,.97);backdrop-filter:blur(8px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.nav .brand{font-family:var(--display);font-weight:700;text-decoration:none;white-space:nowrap}
+.nav .brand span{color:var(--marigold)}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav ul::-webkit-scrollbar{display:none}
+.nav li a{display:block;padding:7px 10px;border-radius:999px;font-family:var(--display);font-size:14px;text-decoration:none;color:#f4e0dd;white-space:nowrap}
+.nav li a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.nav li a.on{background:var(--marigold);color:var(--plum)}
+
+/* hero */
+.banner{background:var(--plum);line-height:0}
+.banner img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:center 30%}
+.hero{background:var(--plum);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end;padding-top:44px;padding-bottom:52px}
+.hero .course{font-family:var(--display);font-size:16px;color:#f1d9d6;margin-bottom:16px}
+.hero .course b{color:var(--marigold)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:700;letter-spacing:-.02em}
+.hero h1 span{display:block;color:var(--marigold)}
+.hero .lede{font-size:1.15rem;color:#f8eae8;max-width:34em;margin:22px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btns{justify-content:flex-end}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:16px;text-decoration:none;padding:13px 22px;border-radius:999px;border:2px solid transparent;cursor:pointer}
+.btn.solid{background:var(--marigold);color:var(--plum)}
+.btn.solid:hover{background:#ffc933}
+.btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn.ghost:hover{border-color:#fff}
+.facts{background:var(--plum-2);color:#fff;border-top:4px solid var(--marigold)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:20px 20px 20px 0;border-right:1px solid rgba(255,255,255,.14);margin-right:20px}
+.facts div:last-child{border:0;margin:0}
+.facts dt{font-family:var(--display);font-size:14px;color:#f1d9d6;margin-bottom:4px}
+.facts dd{margin:0;font-family:var(--display);font-weight:600;font-size:17px;line-height:1.3}
+dl{margin:0}
+
+/* sections */
+section{padding:84px 0 12px}
+.head{max-width:46em;margin-bottom:34px}
+.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:700;margin-bottom:12px}
+.head p{color:var(--muted);margin:0}
+h3{font-size:1.3rem;font-weight:700}
+.sub{font-size:1.45rem;font-weight:700;margin:52px 0 8px}
+.subp{color:var(--muted);max-width:44em;margin:0 0 22px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:44px;align-items:start}
+.about .prose p{max-width:38em}
+.about .prose p:first-child{font-size:1.18rem;line-height:1.55}
+.aside{border-left:4px solid var(--marigold);padding:4px 0 4px 22px}
+.aside h3{font-size:1.1rem;margin-bottom:8px}
+.aside p,.aside ul{font-size:16.5px}
+.aside ul{margin:0 0 18px;padding-left:18px}
+.aside li{margin-bottom:4px}
+.clos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px;border-top:1px solid var(--line)}
+.clos li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.clos .n{font-family:var(--display);font-weight:700;font-size:14px;color:var(--plum);background:var(--gold-soft);border-radius:8px;padding:4px 0;text-align:center;align-self:start}
+.clos b{font-family:var(--head);font-size:1.08rem;display:block;margin-bottom:2px}
+.clos span{font-size:16px;color:#3d2c2e}
+
+/* professor */
+.prof{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start}
+.portrait{margin:0;border-radius:var(--r);overflow:hidden;background:var(--tint);border-bottom:6px solid var(--marigold)}
+.portrait img{display:block;width:100%;height:auto}
+.bio .nm{font-size:1.8rem;margin-bottom:4px}
+.bio .role{font-family:var(--display);color:var(--muted);font-size:16px;margin-bottom:18px}
+.bio>p{max-width:40em}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:22px 32px;margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.creds h4{font-family:var(--display);font-size:14px;color:var(--plum);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.creds ul{margin:0;padding-left:18px;font-size:16px}
+.creds li{margin-bottom:4px}
+.creds li span{display:block;color:var(--muted);font-size:14.5px}
+
+/* roadmap */
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.term h3{background:var(--plum);color:#fff;padding:16px 20px;font-size:1.35rem;display:flex;justify-content:space-between;align-items:baseline}
+.term h3 span{font-family:var(--display);font-weight:600;font-size:14px;color:var(--marigold)}
+.wks{list-style:none;margin:0;padding:0}
+.wk{padding:14px 20px;border-bottom:1px dashed var(--line)}
+.wk:last-child{border:0}
+.wk .n{font-family:var(--display);font-size:13.5px;font-weight:700;color:var(--muted)}
+.wk h4{font-size:1.06rem;margin:2px 0 4px}
+.wk p{margin:0;font-size:15.5px;color:#3d2c2e;line-height:1.45}
+.wk.exam{background:var(--gold-soft)}
+.wk.exam h4{color:var(--plum)}
+
+/* modules */
+.mods{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.wkrow{padding:10px 22px;background:#f6eceb;font-family:var(--display);font-weight:700;font-size:15px;border-bottom:1px solid var(--line)}
+.mod{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line)}
+.mod:last-child{border:0}
+.mod .no{font-family:var(--head);font-weight:700;font-size:1.6rem;color:var(--plum)}
+.mod .t{font-family:var(--head);font-weight:700;font-size:1.1rem;line-height:1.25}
+.mod .s{font-size:15px;color:var(--muted);display:block;font-family:var(--body);font-weight:400;margin-top:3px;line-height:1.45}
+.mod .lk{display:flex;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:6px 16px}
+.open{font-family:var(--display);font-weight:700;font-size:15px;color:var(--plum);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--marigold);text-decoration-thickness:2px;white-space:nowrap}
+.open.alt{color:var(--muted);text-decoration-color:var(--line)}
+.mod.examrow{background:var(--gold-soft)}
+.submit{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:var(--gold-soft);border:1px solid #ecd48a;border-radius:var(--r);padding:24px 26px;margin-top:16px}
+.submit h3{margin-bottom:8px}
+.submit p,.submit ul{font-size:16.5px;margin:0 0 8px}
+.submit ul{padding-left:18px;margin:0}
+.submit li{margin-bottom:4px}
+.btn.dark{background:var(--plum);color:#fff;text-align:center}
+.btn.dark:hover{background:var(--plum-2)}
+.open.subm{background:var(--marigold);color:var(--plum);text-decoration:none;padding:3px 12px;border-radius:999px}
+@media (max-width:760px){.submit{grid-template-columns:1fr}}
+.note{background:var(--tint);border-radius:var(--r);padding:18px 22px;margin-top:16px;font-size:16.5px}
+.note b{font-family:var(--display)}
+
+/* portfolio */
+.port{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pcard{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--plum);border-radius:var(--r);padding:22px 24px}
+.pcard .lv{font-family:var(--display);font-size:14px;font-weight:700;color:var(--muted)}
+.pcard h3{margin:4px 0 12px}
+.pcard ol{margin:0;padding-left:20px;font-size:16px}
+.pcard li{margin-bottom:8px}
+.pcard li b{font-family:var(--display);font-size:15px}
+
+/* readings */
+.rintro{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;margin-bottom:28px}
+.check{background:var(--gold-soft);border-radius:var(--r);padding:20px 24px;font-size:16px}
+.check h3{font-size:1.1rem;margin-bottom:8px}
+.check ul{margin:0;padding-left:18px}
+.check li{margin-bottom:4px}
+.rterm{border:1px solid var(--line);border-radius:var(--r);margin-bottom:14px;background:var(--card);overflow:hidden}
+.rterm summary{list-style:none;cursor:pointer;padding:18px 22px;font-family:var(--head);font-weight:700;font-size:1.3rem;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.rterm summary::-webkit-details-marker{display:none}
+.rterm summary::after{content:"+";font-family:var(--display);color:var(--plum);font-size:1.4rem;line-height:1}
+.rterm[open] summary::after{content:"\2013"}
+.rterm summary span{font-family:var(--display);font-weight:600;font-size:14px;color:var(--muted);margin-left:auto}
+.rterm[open] summary{border-bottom:1px solid var(--line);background:#fdf9f8}
+.rgrid{padding:6px 22px 10px}
+.rblock{padding:18px 0;border-bottom:1px dashed var(--line);scroll-margin-top:80px}
+.rblock:last-child{border:0}
+.rblock h4{font-size:1.12rem;margin-bottom:10px}
+.rblock h4 span{display:inline-block;font-family:var(--display);font-size:13px;font-weight:700;background:var(--plum);color:#fff;border-radius:999px;padding:2px 10px;margin-right:10px;vertical-align:2px}
+.rl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rl li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column}
+.rl a{font-family:var(--head);font-weight:700;font-size:1.04rem;line-height:1.3;color:var(--plum);text-decoration-color:var(--marigold);text-underline-offset:3px}
+.rl .pub{font-family:var(--display);font-size:13.5px;color:var(--muted);margin:4px 0 6px}
+.rl .why{font-size:15.5px;line-height:1.5}
+.books{margin:0;padding-left:20px;font-size:16px}
+.books li{margin-bottom:6px}
+
+/* grading */
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.gtable{width:100%;border-collapse:collapse;font-size:16.5px}
+.gtable td{padding:10px 0;border-bottom:1px solid var(--line)}
+.gtable td:last-child{text-align:right;font-family:var(--display);font-weight:700;color:var(--plum)}
+.gtable tr.big td{font-family:var(--display);font-weight:700;color:var(--ink)}
+.gtable tr.big td:last-child{color:var(--plum)}
+.gtable tr.ind td:first-child{padding-left:18px}
+.gtable tr:last-child td{border:0}
+.gcard p{font-size:16.5px}
+.big-n{font-family:var(--head);font-weight:700;font-size:3rem;color:var(--plum);line-height:1}
+
+/* policies */
+.pols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pol{background:var(--tint);border-radius:var(--r);padding:22px 24px}
+.pol h3{font-size:1.12rem;margin-bottom:8px}
+.pol p{font-size:16px;margin:0}
+
+/* footer */
+footer{background:var(--plum);color:#f4e0dd;margin-top:96px;padding:48px 0 40px;font-size:16px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:end}
+footer .motto{font-family:var(--head);font-weight:700;font-size:1.5rem;color:#fff;margin-bottom:6px}
+footer .r{text-align:right;font-family:var(--display);font-size:14px}
+footer a{color:var(--marigold)}
+
+@media (max-width:960px){
+  .hero .wrap,.about,.prof,.rintro,.grade{grid-template-columns:1fr}
+  .hero .btns{justify-content:flex-start}
+  .terms,.port,.pols{grid-template-columns:1fr}
+  .clos,.creds{grid-template-columns:1fr}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(2){border:0;margin:0}
+  .prof .portrait{max-width:280px}
+  footer .wrap{grid-template-columns:1fr}
+  footer .r{text-align:left}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .nav .brand{display:none}
+  .nav ul{margin-left:0}
+  .banner img{max-height:none}
+  .mod{grid-template-columns:44px 1fr}
+  .mod .lk{grid-column:2;justify-content:flex-start;flex-wrap:wrap}
+  .facts .wrap{grid-template-columns:1fr}
+  .facts div{border:0;margin:0;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+  section{padding-top:64px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.nav,.banner,.btns{display:none}.rterm{break-inside:avoid}details.rterm>div{display:block}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">ENG <span>1000</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#professor">Professor</a></li>
+      <li><a href="#roadmap">Roadmap</a></li>
+      <li><a href="#modules">Modules</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#readings">Readings</a></li>
+      <li><a href="#grading">Grading</a></li>
+      <li><a href="#policies">Policies</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="banner">
+    <picture>
+      <source media="(max-width:700px)" srcset="assets/hero-sm.jpg">
+      <img src="assets/hero.jpg" width="2010" height="782" alt="Young professionals at work: a nurse with a patient, an engineer on a construction site, a psychologist, a ship's officer, a business analyst and a laboratory scientist, above an open book with icons for messages, documents, teams and data.">
+    </picture>
+  </div>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="course"><b>ENG 1000</b> · 3 units · College of Arts, Sciences and Education · UPHSD Molino</p>
+        <h1>English for <span>the Profession</span></h1>
+        <p class="lede">The letters, reports, emails, resumes, SBAR notes, proposals and presentations you will use at work, written and delivered clearly, accurately and with care for patients, clients and co-workers.</p>
+      </div>
+      <div class="btns">
+        <a class="btn solid" href="#modules">Go to the modules</a>
+        <a class="btn ghost" href="#readings">Further reading</a>
+      </div>
+    </div>
+  </div>
+  <div class="facts">
+    <dl class="wrap">
+      <div><dt>Term</dt><dd>2nd Semester, AY 2026–2027</dd></div>
+      <div><dt>Length</dt><dd>18 weeks · 3 hours a week</dd></div>
+      <div><dt>Professor</dt><dd>Dr. Carlo S. Villalona, LPT</dd></div>
+      <div><dt>Consultation</dt><dd>Tuesdays, 7:00 AM – 1:00 PM</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+  <div class="head">
+    <h2>About the course</h2>
+    <p>A general education course in English for Specific Purposes, built for future allied health and engineering professionals.</p>
+  </div>
+  <div class="about">
+    <div class="prose">
+      <p>Most of what professionals write and say at work follows a pattern: a referral letter, an incident report, a handover, a toolbox talk, a project pitch. This course teaches those patterns and the judgment behind them.</p>
+      <p>You will produce the written, oral and digital texts that health care and engineering professionals use every day: letters, memoranda, incident and technical reports, emails, resumes and application letters, minutes, SBAR handover notes, project proposals and stakeholder presentations.</p>
+      <p>Throughout the semester we pay close attention to clarity, accuracy, tone, structure and purpose; to precise terminology, units and abbreviations; to plain language for patients, clients and the public; and to confidentiality and ethical, inclusive and intercultural communication. You may use digital and AI tools, but you are expected to use them responsibly and to say when you have.</p>
+      <p>The course follows the general education framework of CHED Memorandum Order No. 20, s. 2013, and is benchmarked against professional and engineering communication courses in the Philippines and abroad. By the end, you will have a portfolio of professional outputs that shows you are ready for work, here and overseas.</p>
+    </div>
+    <aside class="aside">
+      <h3>Course details</h3>
+      <ul>
+        <li><b>Code:</b> ENG 1000</li>
+        <li><b>Credit:</b> 3 units</li>
+        <li><b>Prerequisites:</b> BSED 2108, BSED 2107</li>
+        <li><b>Co-requisites:</b> none</li>
+        <li><b>Mode:</b> synchronous classes with asynchronous tasks</li>
+      </ul>
+      <h3>Who it is for</h3>
+      <p>Students heading into allied health and engineering, and anyone who will write and speak in English on behalf of a hospital, laboratory, firm or project team.</p>
+    </aside>
+  </div>
+
+  <h3 class="sub">By the end of the semester, you will be able to…</h3>
+  <p class="subp">The five course learning outcomes from the approved syllabus.</p>
+  <ol class="clos">
+    <li><span class="n">CLO 1</span><div><b>Explain professional communication</b><span>Explain the principles, conventions and ethics of professional communication in allied health and engineering workplaces, with clarity, integrity and social responsibility.</span></div></li>
+    <li><span class="n">CLO 2</span><div><b>Write workplace documents</b><span>Produce clear, accurate, audience-appropriate letters, memoranda, incident and technical reports, emails, minutes and handover notes, using standard formats, plain language and precise terminology, units and abbreviations.</span></div></li>
+    <li><span class="n">CLO 3</span><div><b>Apply for work</b><span>Prepare a resume or CV, an application letter and a professional portfolio for local and international employment, and communicate confidently and honestly in interviews and professional online spaces.</span></div></li>
+    <li><span class="n">CLO 4</span><div><b>Speak with people at work</b><span>Communicate effectively with patients, clients, team members and stakeholders in meetings, handovers and presentations, using verbal, non-verbal, visual and multimodal strategies.</span></div></li>
+    <li><span class="n">CLO 5</span><div><b>Propose and pitch</b><span>Develop and present a research-informed project proposal that addresses a health, safety or engineering need in the community, using digital and AI tools responsibly.</span></div></li>
+  </ol>
+</div></section>
+
+<!-- PROFESSOR -->
+<section id="professor"><div class="wrap">
+  <div class="head"><h2>Your professor</h2></div>
+  <div class="prof">
+    <figure class="portrait"><img src="assets/professor.jpg" width="720" height="900" alt="Portrait of Dr. Carlo S. Villalona, LPT"></figure>
+    <div class="bio">
+      <h3 class="nm">Carlo S. Villalona, LPT, PhD</h3>
+      <p class="role">Associate Professor and Program Chair, BSEd English · Professor, ENG 1000</p>
+      <p>An applied linguist and academic leader with more than 20 years of experience across higher education and international K–12 schooling, in the Philippines and overseas. His work has moved between the classroom and academic leadership: university teaching and curriculum coordination, curriculum and instruction, and senior school leadership, including service as a deputy headmaster and as head of an International Baccalaureate school.</p>
+      <p>He has supported higher-education accreditation and IB authorization, led curriculum governance and syllabus standardization, and built systems for monitoring student progress. He also prepares international learners for IELTS, TOEFL iBT, and the Digital SAT, which keeps him close to the English that people actually need for work and study abroad.</p>
+      <div class="creds">
+        <div><h4>Education</h4><ul>
+          <li>PhD in Applied Linguistics</li>
+          <li>MAEd in English Language and Literature Teaching</li>
+          <li>BSEd in English, cum laude</li>
+        </ul></div>
+        <div><h4>Certifications</h4><ul>
+          <li>TESOL/TEFL Trainer</li>
+          <li>Diploma in TESOL</li>
+          <li>Highfield Level 4 Education and Training</li>
+          <li>Co-Active Coaching</li>
+        </ul></div>
+        <div><h4>Areas of practice</h4><ul>
+          <li>Language education and applied linguistics</li>
+          <li>Curriculum design and academic quality assurance</li>
+          <li>English proficiency test preparation</li>
+        </ul></div>
+        <div><h4>Contact</h4><ul>
+          <li>carlo.villalon@perpetualdalta.edu.ph<span>Use this address for all course communication.</span></li>
+          <li>Consultation: Tuesdays, 7:00 AM – 1:00 PM</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ROADMAP -->
+<section id="roadmap"><div class="wrap">
+  <div class="head">
+    <h2>Semester roadmap</h2>
+    <p>Eighteen weeks in three terms. Each week has a three-hour class and, most weeks, a task that goes into your portfolio. Each term ends with an examination.</p>
+  </div>
+  <div class="terms"><div class="term"><h3>Prelim <span>Weeks 1–6</span></h3><ol class="wks"><li class="wk"><span class="n">Week 1</span><h4>Course Orientation</h4><p>Recitation on the University&#x27;s key features; sharing of thoughts</p></li><li class="wk"><span class="n">Week 2</span><h4>Communication in the Professions</h4><p>Task 1: Workplace announcement (video and written notice for a ward, laboratory or project site)</p></li><li class="wk"><span class="n">Week 3</span><h4>Audience Analysis and Plain Language</h4><p>Seatwork: plain-language rewrite of a clinical or technical paragraph, with an audience analysis worksheet</p></li><li class="wk"><span class="n">Week 4</span><h4>Precision in Professional Writing</h4><p>Task 2: Revised letter with an editing log</p></li><li class="wk"><span class="n">Week 5</span><h4>Business Correspondence</h4><p>Task 3: Writing a business letter</p></li><li class="wk exam"><span class="n">Week 6</span><h4>Prelim Examination</h4><p>Test and final performance-based assessment for the term.</p></li></ol></div><div class="term"><h3>Midterm <span>Weeks 7–12</span></h3><ol class="wks"><li class="wk"><span class="n">Week 7</span><h4>Memoranda and Workplace Reports</h4><p>Seatwork: memorandum. Task 1: Presenting a report</p></li><li class="wk"><span class="n">Week 8</span><h4>Electronic and Inter-office Communication</h4><p>Task 2: Sending a professional email</p></li><li class="wk"><span class="n">Week 9</span><h4>Career Documents</h4><p>Task 3: Resume, cover letter and portfolio outline</p></li><li class="wk"><span class="n">Week 10</span><h4>Job Interview Skills</h4><p>Mock interview</p></li><li class="wk"><span class="n">Week 11</span><h4>Professional Online Image and Follow-up</h4><p>Question and answer; recitation</p></li><li class="wk exam"><span class="n">Week 12</span><h4>Midterm Examination</h4><p>Test and final performance-based assessment for the term.</p></li></ol></div><div class="term"><h3>Finals <span>Weeks 13–18</span></h3><ol class="wks"><li class="wk"><span class="n">Week 13</span><h4>Workplace Meetings</h4><p>Mock meeting, with an agenda and observation checklist</p></li><li class="wk"><span class="n">Week 14</span><h4>Minutes and SBAR Handover</h4><p>Task 1: Minutes of a meeting and an SBAR handover note</p></li><li class="wk"><span class="n">Week 15</span><h4>Writing the Project Proposal</h4><p>Task 2: Project proposal or concept paper</p></li><li class="wk"><span class="n">Week 16</span><h4>Presenting to Stakeholders</h4><p>Task 3: Slide deck and pitch for your concept paper</p></li><li class="wk"><span class="n">Week 17</span><h4>Intercultural and Inclusive Communication</h4><p>Case analysis of cross-cultural encounters</p></li><li class="wk exam"><span class="n">Week 18</span><h4>Final Examination</h4><p>Test and final performance-based assessment for the term.</p></li></ol></div></div>
+</div></section>
+
+<!-- MODULES -->
+<section id="modules"><div class="wrap">
+  <div class="head">
+    <h2>Weekly modules</h2>
+    <p>Open the module before class, then submit your task in that module's folder. Slides are added through the semester, and each module links to its further reading.</p>
+  </div>
+  <div class="mods"><div class="wkrow">Prelim</div><div class="mod" id="m-w1"><span class="no">01</span><span class="t">Course Orientation<span class="s">Outcome-Based Education; UPHSD philosophy, vision, mission, core values and graduate attributes; the course syllabus</span></span><span class="lk"><a class="open" href="https://docs.google.com/presentation/d/1z1rw4WeoYHUk0GUfKrH0-RjDAnggfThIASz7FQ8ksNM/edit?usp=sharing" target="_blank" rel="noopener">Slides</a><a class="open" href="https://docs.google.com/document/d/1qvYeDMycFVNwDSzkpYm3UoS1ks6I8ScnimemQcKG5aU/edit?usp=sharing" target="_blank" rel="noopener">Syllabus overview</a></span></div><div class="mod" id="m-w2"><span class="no">02</span><span class="t">Communication in the Professions<span class="s">Nature, goals and ethics; the 8 Cs; formal and informal communication and registers; communication in health care and engineering teams</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1odpjWq1H6fwTAQwVjoisHlvIqbXPLxA-/view" target="_blank" rel="noopener">Module PDF</a><a class="open" href="https://docs.google.com/presentation/d/1HpE1Kifz8HOVmfW_4qPa32ScDYTcLnNPL5OC0AGnRgM/edit?usp=sharing" target="_blank" rel="noopener">Slides</a><a class="open subm" href="https://drive.google.com/drive/folders/1W7rpdeYhjrI773hNVTcmhyk83l01RhXk" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w2">Readings</a></span></div><div class="mod" id="m-w3"><span class="no">03</span><span class="t">Audience Analysis and Plain Language<span class="s">The professional communication process; audience, purpose and context; plain language for clinical and technical information</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1nesS5U_d8kNpOKYZf0a2LLzEaOpt65yo/view" target="_blank" rel="noopener">Module PDF</a><a class="open" href="https://docs.google.com/presentation/d/1dkbuncmI5QjfLd_bPVbkySJFHvvYaH7zkjQpINPmV-I/edit?usp=sharing" target="_blank" rel="noopener">Slides</a><a class="open subm" href="https://drive.google.com/drive/folders/18EU8eIj7SbageY8QW9kTV8BZgWTskMgQ" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w3">Readings</a></span></div><div class="mod" id="m-w4"><span class="no">04</span><span class="t">Precision in Professional Writing<span class="s">Grammar, style and tone; terminology, units and abbreviations; proofreading and editing; responsible use of digital and AI writing tools</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1EXVPW2XxLBd_MdB-ondvEODlRKhPCFax/view" target="_blank" rel="noopener">Module PDF</a><a class="open" href="https://docs.google.com/presentation/d/14uA_0dsNcYvqnOmVAMCsYpbofZmANvBh4INshrQ48-k/edit?usp=sharing" target="_blank" rel="noopener">Slides</a><a class="open subm" href="https://drive.google.com/drive/folders/1mb_6Oktv3sDvFXtf2uhYmSne6L9QSoFI" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w4">Readings</a></span></div><div class="mod" id="m-w5"><span class="no">05</span><span class="t">Business Correspondence<span class="s">Parts and formats of letters; inquiry, order and request; collection; complaint, claim and adjustment; sales and public relations; endorsement and referral letters</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/11PeY_LnNIOLPQ7yu2AudDd0kGlVCjNzI/view" target="_blank" rel="noopener">Module PDF</a><a class="open" href="https://docs.google.com/presentation/d/1pQL6qy6esvfe1hjiZGkOYDXwF5x5QfrF18e4opjP0eI/edit?usp=sharing" target="_blank" rel="noopener">Slides</a><a class="open subm" href="https://drive.google.com/drive/folders/1H6VTLx8N4a7cHxGRGaMZPh1bv65_hR5b" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w5">Readings</a></span></div><div class="mod examrow"><span class="no">06</span><span class="t">Prelim Examination</span><span></span></div><div class="wkrow">Midterm</div><div class="mod" id="m-w7"><span class="no">07</span><span class="t">Memoranda and Workplace Reports<span class="s">Memoranda and notices; incident and accident reports (patient safety and site safety); progress and laboratory or technical reports; recommendation reports</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1Oyq_hlFESch4iIvw63WSKg4NjHlj6OYg/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/1FcieRtV4kjmNdLxqgMUbnqavg55yfnSg" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w7">Readings</a></span></div><div class="mod" id="m-w8"><span class="no">08</span><span class="t">Electronic and Inter-office Communication<span class="s">Inter-office messages; email and messaging platforms; netiquette; confidentiality and the Data Privacy Act of 2012 (RA 10173)</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1nvbz_XTn3oeFEcuwDfsmVlSF8jAVN0CE/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/1cEVdq1MueYJqHKIyHNk69KXufpPAlnX_" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w8">Readings</a></span></div><div class="mod" id="m-w9"><span class="no">09</span><span class="t">Career Documents<span class="s">The resume and CV; the application (cover) letter; the professional portfolio</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1b5coTVbJhjTseh6AManua-ar7E5YISLs/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/1USR400VsmvZSTRZuKy0VWcXpcrtLxqNE" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w9">Readings</a></span></div><div class="mod" id="m-w10"><span class="no">10</span><span class="t">Job Interview Skills<span class="s">Panel, online and behavioral interviews; answering with the STAR technique; voice, articulation and non-verbal communication</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1G_J0pM6gJad57ggVgmTtda_yitkpFhuN/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/1q9i68W8UDLKR2mLo35S_VmgDXuIUN8d2" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w10">Readings</a></span></div><div class="mod" id="m-w11"><span class="no">11</span><span class="t">Professional Online Image and Follow-up<span class="s">Your professional online image and networking profiles; follow-up letters and calls after an application or offer</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1KuS8W-EThMwVkaTHJyVpG5cnE3hAyNV4/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/1I5JVlyMdU6JqkHCUFJ26WMYbAa3m5NGP" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w11">Readings</a></span></div><div class="mod examrow"><span class="no">12</span><span class="t">Midterm Examination</span><span></span></div><div class="wkrow">Finals</div><div class="mod" id="m-w13"><span class="no">13</span><span class="t">Workplace Meetings<span class="s">Conducting, facilitating and taking part in meetings; case conferences, project coordination meetings and safety (toolbox) meetings</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1cfI4pwsPPapY2jcQwXUWUy-xbGariks8/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/16HAcdFVSwuEaDSTYExeCSv7nd5b63Fzg" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w13">Readings</a></span></div><div class="mod" id="m-w14"><span class="no">14</span><span class="t">Minutes and SBAR Handover<span class="s">Minutes of meetings; structured handover and endorsement using SBAR (Situation, Background, Assessment, Recommendation)</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1WhsHjV5nV3NWJus9Q1q8VZ7eioTOOy8g/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/1BsqZ_bzp5PNdmT-KbsWHYw07ZQqHIjpA" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w14">Readings</a></span></div><div class="mod" id="m-w15"><span class="no">15</span><span class="t">Writing the Project Proposal<span class="s">The 3 Ps of a proposal: problem statement, proposed solution and pricing (budget)</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1nzVfvyBJMlPo0v9L0SJe-ffIssHAWo29/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/12C9X5XUWw62tfXrpax0aF53IGfBPaMwu" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w15">Readings</a></span></div><div class="mod" id="m-w16"><span class="no">16</span><span class="t">Presenting to Stakeholders<span class="s">Technical and case presentations; presenting data and multimodal visual aids; delivering an oral presentation</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/19nJGOKAcEFpQNYQGKvgv_DAsp9qi4r3C/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/19XYc4lf146p9uRh2ZiIISvwRpfDqVtvB" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w16">Readings</a></span></div><div class="mod" id="m-w17"><span class="no">17</span><span class="t">Intercultural and Inclusive Communication<span class="s">Communication in the global workplace; World Englishes and intelligibility; inclusive, gender-fair and disability-inclusive language</span></span><span class="lk"><a class="open" href="https://drive.google.com/file/d/1-EzDyK-nb8zsJlxmndhUU2mOD4BeV6f4/view" target="_blank" rel="noopener">Module PDF</a><a class="open subm" href="https://drive.google.com/drive/folders/1-4gPpshrh2BpYfAy643KCLX86i33Lw5W" target="_blank" rel="noopener">Submit task</a> <a class="open alt" href="#r-w17">Readings</a></span></div><div class="mod examrow"><span class="no">18</span><span class="t">Final Examination</span><span></span></div></div>
+  <div class="submit">
+    <div>
+      <h3>Submitting your module tasks</h3>
+      <p>Each module has its own submission folder on Google Drive. Use the <b>Submit task</b> link beside the module, or open the main folder and go to the term and module.</p>
+      <ul>
+        <li>Sign in with your UPHSD account before you upload.</li>
+        <li>Upload to the folder for that week's module only.</li>
+        <li>Start the file name with your surname and the module number, for example <i>DelaCruz_M02_Task1</i>, so your work is easy to find.</li>
+        <li>Upload only your own files, and leave other students' files alone.</li>
+      </ul>
+    </div>
+    <a class="btn dark" href="https://drive.google.com/drive/folders/1z8yCn3GpsC-PyxZg4NnEg4zKZEwwNNNM" target="_blank" rel="noopener">Open the submission folders</a>
+  </div>
+  <p class="note"><b>Can't open a file?</b> Module PDFs, slides and submission folders are on Google Drive. Sign in with your UPHSD account first. If a file still won't open, email your professor with the week number and the file name.</p>
+</div></section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio"><div class="wrap">
+  <div class="head">
+    <h2>Your professional portfolio</h2>
+    <p>The performance tasks add up to a portfolio you can show an employer. Each one is graded with a rubric.</p>
+  </div>
+  <div class="port">
+    <div class="pcard"><span class="lv">Prelim · Weeks 1–6</span><h3>Getting the basics right</h3><ol>
+      <li><b>Workplace announcement</b><br>A video and a written notice for a ward, laboratory or project site.</li>
+      <li><b>Plain-language rewrite</b><br>A clinical or technical paragraph rewritten for a lay reader, with an audience analysis.</li>
+      <li><b>Revised letter with editing log</b><br>What you changed, and why.</li>
+      <li><b>Business letter</b><br>Inquiry, request, complaint, claim, referral or another type.</li>
+    </ol></div>
+    <div class="pcard"><span class="lv">Midterm · Weeks 7–12</span><h3>Reports and getting hired</h3><ol>
+      <li><b>Report presentation</b><br>An incident, progress, technical or recommendation report.</li>
+      <li><b>Professional email</b><br>Clear, courteous and careful with personal data.</li>
+      <li><b>Resume, cover letter and portfolio outline</b><br>Tailored to a real job posting in your field.</li>
+      <li><b>Mock interview</b><br>Answering behavioral questions with STAR.</li>
+    </ol></div>
+    <div class="pcard"><span class="lv">Finals · Weeks 13–18</span><h3>Teams, proposals and people</h3><ol>
+      <li><b>Mock meeting</b><br>With an agenda and an observation checklist.</li>
+      <li><b>Minutes and SBAR handover note</b><br>Decisions and action items, then a structured handover.</li>
+      <li><b>Project proposal or concept paper</b><br>A real health, safety, environmental or engineering need.</li>
+      <li><b>Proposal pitch</b><br>Slides and a presentation to stakeholders, then a case analysis on intercultural communication.</li>
+    </ol></div>
+  </div>
+</div></section>
+
+<!-- READINGS -->
+<section id="readings"><div class="wrap">
+  <div class="head">
+    <h2>Further reading</h2>
+    <p>30 free sources for personal reading, matched to the weekly topics. They are optional, but they are where the course ideas come from, and they will still be useful after you graduate.</p>
+  </div>
+  <div class="rintro">
+    <div>
+      <p>Every link here goes to the organization that wrote the material: a university writing center, a government agency, a professional body or an international organization. Each one was checked and working when this list was put together in December 2026. They are free to read and need no account.</p>
+      <p>Read them as a professional would. Skim first, find the part that answers your question, and keep the useful ones bookmarked. Where a source is from another country, notice what you would need to adjust for a Philippine hospital, plant or office.</p>
+    </div>
+    <div class="check">
+      <h3>Before you trust any web source</h3>
+      <ul>
+        <li><b>Who wrote it?</b> Look for a named organization or author with real expertise.</li>
+        <li><b>When?</b> Check the date. Rules on privacy, safety and citation change.</li>
+        <li><b>Where's the evidence?</b> Good sources cite theirs.</li>
+        <li><b>Who benefits?</b> Be careful with pages that are mainly selling something.</li>
+        <li><b>AI summaries:</b> go back to the original before you quote or cite it.</li>
+      </ul>
+    </div>
+  </div>
+  <details class="rterm" open><summary>Prelim readings <span>Weeks 1–6</span></summary><div class="rgrid"><div class="rblock" id="r-w2"><h4><span>Week 2</span>Communication in the Professions</h4><ul class="rl"><li><a href="https://www.nspe.org/career-growth/nspe-code-ethics-engineers" target="_blank" rel="noopener">NSPE Code of Ethics for Engineers</a><span class="pub">National Society of Professional Engineers</span><span class="why">A short, widely cited code. Read the sections on honesty in public statements and on confidentiality, then notice how much of engineering ethics is about communication.</span></li><li><a href="https://www.who.int/publications/i/item/9789241501958" target="_blank" rel="noopener">Patient Safety Curriculum Guide: Multi-professional Edition</a><span class="pub">World Health Organization</span><span class="why">Free WHO guide for health students. Topic 4, on being an effective team player, shows why clear communication is treated as a safety issue.</span></li><li><a href="https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/workplace_writers.html" target="_blank" rel="noopener">Workplace Writers: resources and presentations</a><span class="pub">Purdue Online Writing Lab</span><span class="why">A starting page that links Purdue&#x27;s guides on effective workplace writing, job-search documents and more. Useful all semester.</span></li></ul></div><div class="rblock" id="r-w3"><h4><span>Week 3</span>Audience Analysis and Plain Language</h4><ul class="rl"><li><a href="https://digital.gov/guides/plain-language" target="_blank" rel="noopener">Plain Language Guide Series</a><span class="pub">Digital.gov (U.S. General Services Administration)</span><span class="why">The current home of the U.S. government&#x27;s plain-language guidance: write for your audience, organize, choose words, test.</span></li><li><a href="https://www.cdc.gov/ccindex/" target="_blank" rel="noopener">CDC Clear Communication Index</a><span class="pub">U.S. Centers for Disease Control and Prevention</span><span class="why">A research-based checklist for health materials meant for the public. Try scoring a patient leaflet with it.</span></li><li><a href="https://centerforplainlanguage.org/learning-training/tools-training/" target="_blank" rel="noopener">Federal Plain Language Guidelines (reposted)</a><span class="pub">Center for Plain Language</span><span class="why">The full guidelines that used to sit on plainlanguage.gov, kept available as a PDF. Good for before-and-after examples.</span></li></ul></div><div class="rblock" id="r-w4"><h4><span>Week 4</span>Precision in Professional Writing</h4><ul class="rl"><li><a href="https://home.ecri.org/blogs/ismp-resources/list-of-error-prone-abbreviations" target="_blank" rel="noopener">List of Error-Prone Abbreviations, Symbols, and Dose Designations</a><span class="pub">Institute for Safe Medication Practices (ISMP)</span><span class="why">Real abbreviations that have caused medication errors, with the safer form to use instead. Essential for allied health students.</span></li><li><a href="https://physics.nist.gov/cuu/pdf/sp811.pdf" target="_blank" rel="noopener">Guide for the Use of the International System of Units (SI), SP 811</a><span class="pub">National Institute of Standards and Technology (NIST)</span><span class="why">How to write units, symbols and numbers correctly. The checklist near the front is a quick way to proofread a lab or technical report.</span></li><li><a href="https://apastyle.apa.org/blog/cite-generative-ai-references" target="_blank" rel="noopener">Citing Generative AI in APA Style: Reference Formats</a><span class="pub">APA Style</span><span class="why">How to disclose and cite AI tools in your work, which this course asks you to do whenever you use them.</span></li></ul></div><div class="rblock" id="r-w5"><h4><span>Week 5</span>Business Correspondence</h4><ul class="rl"><li><a href="https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/basic_business_letters/" target="_blank" rel="noopener">Writing the Basic Business Letter</a><span class="pub">Purdue Online Writing Lab</span><span class="why">Block format, parts of a letter and annotated samples. Keep it open while you draft your Week 5 letter.</span></li></ul></div></div></details><details class="rterm" ><summary>Midterm readings <span>Weeks 7–12</span></summary><div class="rgrid"><div class="rblock" id="r-w7"><h4><span>Week 7</span>Memoranda and Workplace Reports</h4><ul class="rl"><li><a href="https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/memos/index.html" target="_blank" rel="noopener">Memos: General Introduction</a><span class="pub">Purdue Online Writing Lab</span><span class="why">Audience, parts, format and a sample memo, in four short pages.</span></li><li><a href="https://www.osha.gov/incident-investigation" target="_blank" rel="noopener">Incident Investigation</a><span class="pub">U.S. Occupational Safety and Health Administration (OSHA)</span><span class="why">OSHA&#x27;s resources on investigating workplace incidents, including a free guide for employers with a sample incident form. Note why OSHA prefers the word “incident” to “accident.”</span></li></ul></div><div class="rblock" id="r-w8"><h4><span>Week 8</span>Electronic and Inter-office Communication</h4><ul class="rl"><li><a href="https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html" target="_blank" rel="noopener">Email Etiquette</a><span class="pub">Purdue Online Writing Lab</span><span class="why">Subject lines, length, tone and replies, explained briefly.</span></li><li><a href="https://www.privacy.gov.ph/data-privacy-act/" target="_blank" rel="noopener">Data Privacy Act of 2012 (Republic Act No. 10173)</a><span class="pub">National Privacy Commission, Philippines</span><span class="why">The full text of the law from the agency that enforces it. Read Section 3 (definitions) and the section on sensitive personal information.</span></li></ul></div><div class="rblock" id="r-w9"><h4><span>Week 9</span>Career Documents</h4><ul class="rl"><li><a href="https://owl.purdue.edu/owl/job_search_writing/resumes_and_vitas/index.html" target="_blank" rel="noopener">Résumés and CVs</a><span class="pub">Purdue Online Writing Lab</span><span class="why">How resumes and CVs differ, what goes in each section, and how to tailor them to a job post.</span></li><li><a href="https://owl.purdue.edu/owl/job_search_writing/preparing_an_application/example_employment_documents.html" target="_blank" rel="noopener">Example Employment Documents</a><span class="pub">Purdue Online Writing Lab</span><span class="why">Annotated sample resumes, CVs and cover letters for different fields.</span></li></ul></div><div class="rblock" id="r-w10"><h4><span>Week 10</span>Job Interview Skills</h4><ul class="rl"><li><a href="https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews" target="_blank" rel="noopener">Using the STAR Method for Your Next Behavioral Interview</a><span class="pub">MIT Career Advising &amp; Professional Development</span><span class="why">A clear explanation of Situation, Task, Action, Result, with a worksheet for preparing three to five stories.</span></li></ul></div><div class="rblock" id="r-w11"><h4><span>Week 11</span>Professional Online Image and Follow-up</h4><ul class="rl"><li><a href="https://www.wm.edu/offices/career/students/advising-topics/online-presence/" target="_blank" rel="noopener">LinkedIn &amp; Online Presence</a><span class="pub">William &amp; Mary Career Development</span><span class="why">Practical advice on profiles, photos and what employers see when they search for you.</span></li><li><a href="https://owl.purdue.edu/owl/job_search_writing/skilled_labor_job_search_resources/skilled_labor_job_search_resources.html" target="_blank" rel="noopener">Skilled Labor Job Search Resources</a><span class="pub">Purdue Online Writing Lab</span><span class="why">Includes guidance and samples for follow-up and thank-you letters after an application or interview.</span></li></ul></div></div></details><details class="rterm" ><summary>Finals readings <span>Weeks 13–18</span></summary><div class="rgrid"><div class="rblock" id="r-w13"><h4><span>Week 13</span>Workplace Meetings</h4><ul class="rl"><li><a href="https://www.ccohs.ca/oshanswers/hsprograms/safety-talks-how-to.html" target="_blank" rel="noopener">Safety Talks: How To</a><span class="pub">Canadian Centre for Occupational Health and Safety (CCOHS)</span><span class="why">What a toolbox talk is, how to prepare one and how to keep workers involved.</span></li></ul></div><div class="rblock" id="r-w14"><h4><span>Week 14</span>Minutes and SBAR Handover</h4><ul class="rl"><li><a href="https://www.ihi.org/library/tools/sbar-tool-situation-background-assessment-recommendation" target="_blank" rel="noopener">SBAR Tool: Situation-Background-Assessment-Recommendation</a><span class="pub">Institute for Healthcare Improvement (IHI)</span><span class="why">The SBAR toolkit used in many hospitals, with guidelines and a worked example.</span></li><li><a href="https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html" target="_blank" rel="noopener">Tool: SBAR (TeamSTEPPS)</a><span class="pub">U.S. Agency for Healthcare Research and Quality (AHRQ)</span><span class="why">Starter phrases for each part of SBAR and practical examples you can adapt to engineering handovers too.</span></li><li><a href="https://acadgov.msu.edu/About/Writing-Minutes" target="_blank" rel="noopener">Writing Minutes</a><span class="pub">Michigan State University Academic Governance</span><span class="why">A short introduction to minute-taking based on Robert&#x27;s Rules: record what was done, not everything that was said.</span></li></ul></div><div class="rblock" id="r-w15"><h4><span>Week 15</span>Writing the Project Proposal</h4><ul class="rl"><li><a href="https://writingcenter.unc.edu/tips-and-tools/grant-proposals-or-give-me-the-money/" target="_blank" rel="noopener">Grant Proposals (or Give Me the Money!)</a><span class="pub">The Writing Center, University of North Carolina at Chapel Hill</span><span class="why">Walks through each part of a proposal, from the problem statement to the budget and timeline.</span></li></ul></div><div class="rblock" id="r-w16"><h4><span>Week 16</span>Presenting to Stakeholders</h4><ul class="rl"><li><a href="https://mitcommlab.mit.edu/aeroastro/commkit/slide-design/" target="_blank" rel="noopener">Slide Design CommKit</a><span class="pub">MIT Communication Lab (Aeronautics and Astronautics)</span><span class="why">How to build slides that support what you say: visual hierarchy, figures and text.</span></li><li><a href="https://hsph.harvard.edu/research/health-communication/resources/strategies-for-clear-engaging-slides" target="_blank" rel="noopener">Strategies for Clear, Engaging Slides</a><span class="pub">Center for Health Communication, Harvard T.H. Chan School of Public Health</span><span class="why">Tips for health presentations: put your main finding in the title and build around key images.</span></li></ul></div><div class="rblock" id="r-w17"><h4><span>Week 17</span>Intercultural and Inclusive Communication</h4><ul class="rl"><li><a href="https://www.un.org/en/gender-inclusive-language/guidelines.shtml" target="_blank" rel="noopener">Guidelines for Gender-Inclusive Language in English</a><span class="pub">United Nations</span><span class="why">Practical strategies with less-inclusive and more-inclusive examples side by side.</span></li><li><a href="https://www.ungeneva.org/en/about/accessibility/disability-inclusive-language" target="_blank" rel="noopener">Disability-Inclusive Language Guidelines</a><span class="pub">United Nations Office at Geneva</span><span class="why">Respectful terms based on the UN Convention on the Rights of Persons with Disabilities, and terms to avoid.</span></li><li><a href="https://apastyle.apa.org/style-grammar-guidelines/bias-free-language" target="_blank" rel="noopener">Bias-Free Language</a><span class="pub">APA Style</span><span class="why">General principles for writing about people with precision and respect, across age, disability, gender and more.</span></li><li><a href="https://www.britishcouncil.org/voices-magazine/how-teach-english-lingua-franca-elf" target="_blank" rel="noopener">How to Teach English as a Lingua Franca (ELF)</a><span class="pub">British Council (Katy Simpson Davies and Laura Patsko)</span><span class="why">A readable introduction to intelligibility: which features of pronunciation matter most when English is shared across countries.</span></li></ul></div></div></details>
+  <h3 class="sub">Course references</h3>
+  <p class="subp">Books listed in the syllabus. Ask your professor how to get access to them through the course.</p>
+  <ol class="books"><li>Forsyth, P. (2022). <i>How to write reports and proposals: Create attention-grabbing documents that achieve your goals</i> (6th ed.). Kogan Page.</li><li>Murphy, B. L., &amp; Rankin, E. M. (2021). <i>5 steps to a 5: Writing the AP English essay 2021</i>. McGraw-Hill.</li><li>Sadeghpour, M., &amp; Sharifian, F. (2021). <i>Cultural linguistics and world Englishes</i>. Springer.</li><li>Tajeddin, Z., &amp; Alemi, M. (2020). <i>Pragmatics pedagogy in English as an international language</i>. Routledge.</li><li>Walker, R., &amp; Archer, G. (2024). <i>Teaching English pronunciation for a global world</i>. Oxford University Press.</li><li>Kavanagh, M., &amp; Kavanagh, M. (2020). <i>Preparing for the teaching profession</i>. Oxford University Press.</li><li>Lennon, P. (2020). <i>The foundations of teaching English as a foreign language</i>. Routledge.</li></ol>
+</div></section>
+
+<!-- GRADING -->
+<section id="grading"><div class="wrap">
+  <div class="head">
+    <h2>How you are graded</h2>
+    <p>Each term (Prelim, Midterm and Finals) gets its own periodic grade. Your final grade is the average of the three.</p>
+  </div>
+  <div class="grade">
+    <div class="gcard">
+      <table class="gtable">
+        <tr class="big"><td>Class standing</td><td>70%</td></tr>
+        <tr class="ind"><td>Performance tasks (written tasks, performance tasks, research work)</td><td>50%</td></tr>
+        <tr class="ind"><td>Recitation, participation and seatwork</td><td>30%</td></tr>
+        <tr class="ind"><td>Attendance and assignments</td><td>20%</td></tr>
+        <tr class="big"><td>Major examination (Prelim, Midterm or Final)</td><td>30%</td></tr>
+        <tr class="big"><td>Periodic grade</td><td>100%</td></tr>
+      </table>
+      <p style="margin:12px 0 0;color:var(--muted);font-size:15px">The percentages under class standing are shares of the 70%, not of the whole grade.</p>
+    </div>
+    <div class="gcard">
+      <p class="big-n">75%</p>
+      <p><b style="font-family:var(--display)">Passing grade: 75%, or 3.0.</b> The grading system is based on zero.</p>
+      <p>Final grade = (Prelim periodic grade + Midterm periodic grade + Final periodic grade) ÷ 3. Each term counts equally.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- POLICIES -->
+<section id="policies"><div class="wrap">
+  <div class="head"><h2>Course policies</h2></div>
+  <div class="pols">
+    <div class="pol"><h3>Using AI tools</h3><p>You may use AI writing tools responsibly. Check everything they produce for accuracy, and say how you used them in every task where you did. Unchecked AI text is one of the errors this course teaches you to catch.</p></div>
+    <div class="pol"><h3>Honest work</h3><p>Your resume, portfolio and reports must describe what you actually did. In this course, as at work, honesty about your qualifications and your sources is part of the grade.</p></div>
+    <div class="pol"><h3>Privacy in practice tasks</h3><p>When a task uses a patient, client or site scenario, use made-up names and details. Never put real personal or health information into a task, an email or an AI tool.</p></div>
+    <div class="pol"><h3>Communication</h3><p>Email your professor at carlo.villalon@perpetualdalta.edu.ph. Consultation is on Tuesdays, 7:00 AM to 1:00 PM.</p></div>
+    <div class="pol"><h3>Examinations</h3><p>The Prelim (Week 6), Midterm (Week 12) and Final (Week 18) examinations combine a test with a final performance-based assessment.</p></div>
+    <div class="pol"><h3>This website</h3><p>This page is a guide to the course. The approved syllabus is the official document. A copy of the full syllabus is available on request.</p></div>
+  </div>
+</div></section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="motto">Character Building is Nation Building</p>
+      <p style="margin:0">ENG 1000 English for the Profession · College of Arts, Sciences and Education · University of Perpetual Help System DALTA – Molino Campus</p>
+    </div>
+    <p class="r">Dr. Carlo S. Villalona, LPT<br>2nd Semester, AY 2026–2027<br><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<script>
+// Highlight the current section in the nav, and open the right reading group when a "Readings" link is used.
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.nav li a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)});
+          var on=document.querySelector('.nav a.on'); if(on&&on.scrollIntoView&&window.innerWidth<700){on.scrollIntoView({block:'nearest',inline:'center'})}
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){io.observe(s)});
+  }
+  function openFor(hash){
+    if(!hash||hash.indexOf('#r-w')!==0)return;
+    var el=document.querySelector(hash); if(!el)return;
+    var d=el.closest('details'); if(d&&!d.open){d.open=true;setTimeout(function(){el.scrollIntoView()},0)}
+  }
+  document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#r-w"]');if(a)openFor(a.getAttribute('href'))});
+  openFor(location.hash);
+})();
+</script>
+</body>
+</html>
