@@ -10,7 +10,7 @@
 <meta property="og:image" content="assets/hero-sm.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cinzel+Decorative:wght@700;900&family=Public+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
 :root{
   --plum:#5c0f1c;--plum-2:#74182a;--ink:#241517;--muted:#6a5759;--paper:#fff;--card:#fff;--line:#e7d8d6;
@@ -41,7 +41,26 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 /* hero */
 .banner{background:var(--plum);line-height:0}
-.banner img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:center 30%}
+.banner img{display:block;width:100%;height:auto}
+.hero.banner .stage{position:relative;max-width:1400px;margin:0 auto}
+.hero.banner .stage::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 46% 34% at 50% 51%,rgba(30,4,8,.80) 0%,rgba(30,4,8,.55) 45%,rgba(30,4,8,0) 78%)}
+.overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 4%;transform:translateY(2%);line-height:1.2}
+.overlay .code{font-family:"Cinzel",Georgia,serif;font-weight:700;letter-spacing:.42em;padding-left:.42em;
+  font-size:clamp(.8rem,1.9vw,1.55rem);color:#fbe7a6;text-shadow:0 2px 6px rgba(0,0,0,.85);margin:0 0 .25em}
+.overlay .code::before,.overlay .code::after{content:"";display:inline-block;vertical-align:middle;width:clamp(18px,4vw,64px);height:1px;margin:0 .7em;
+  background:linear-gradient(90deg,rgba(242,183,5,0),#f2d27a,rgba(242,183,5,0))}
+.overlay .big{margin:0;font-family:"Cinzel Decorative","Cinzel",Georgia,serif;font-weight:900;line-height:1.02;letter-spacing:.02em;
+  font-size:clamp(1rem,4.3vw,3.8rem);white-space:nowrap;
+  background:linear-gradient(180deg,#fff6d6 0%,#f7d77b 38%,#d79a1c 62%,#fbe3a0 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 2px rgba(40,6,10,.9)) drop-shadow(0 0 18px rgba(0,0,0,.55))}
+.overlay .tag{margin:.55em 0 0;font-style:italic;color:#fff3dc;font-size:clamp(.78rem,1.6vw,1.3rem);text-shadow:0 2px 6px rgba(0,0,0,.9)}
+@media (max-width:700px){.hero.banner .stage::after{background:radial-gradient(ellipse 70% 44% at 50% 51%,rgba(30,4,8,.78),rgba(30,4,8,0) 85%)}.overlay .big{font-size:5.2vw}}
+.quote{padding:96px 0}
+.quote blockquote{margin:0;max-width:22em;font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:clamp(1.6rem,3.6vw,2.6rem);line-height:1.16;letter-spacing:-.02em}
+.quote blockquote mark{background:linear-gradient(transparent 62%,#f2b705 62%);color:inherit}
+.quote cite{display:block;margin-top:20px;font-style:normal;font-size:15px;color:#6b5b5e}
 .hero{background:var(--plum);color:#fff}
 .hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end;padding-top:44px;padding-bottom:52px}
 .hero .course{font-family:var(--display);font-size:16px;color:#f1d9d6;margin-bottom:16px}
@@ -215,7 +234,6 @@ footer a{color:var(--marigold)}
   body{font-size:17px}
   .nav .brand{display:none}
   .nav ul{margin-left:0}
-  .banner img{max-height:none}
   .mod{grid-template-columns:44px 1fr}
   .mod .lk{grid-column:2;justify-content:flex-start;flex-wrap:wrap}
   .facts .wrap{grid-template-columns:1fr}
@@ -267,11 +285,18 @@ footer a{color:var(--marigold)}
 </nav>
 
 <header id="top">
-  <div class="banner">
-    <picture>
-      <source media="(max-width:700px)" srcset="assets/hero-sm.jpg">
-      <img src="assets/hero.jpg" width="2010" height="782" alt="Young professionals at work: a nurse with a patient, an engineer on a construction site, a psychologist, a ship's officer, a business analyst and a laboratory scientist, above an open book with icons for messages, documents, teams and data.">
-    </picture>
+  <div class="hero banner">
+    <div class="stage">
+      <picture>
+        <source media="(max-width:700px)" srcset="assets/hero-sm.jpg">
+        <img src="assets/hero.jpg" width="2000" height="778" alt="Panoramic collage of young professionals at work: a nurse speaking with a patient, a civil engineer reading plans on a construction site, a psychologist taking notes, a ship's officer in front of a cargo vessel, a business analyst presenting data, and a laboratory scientist holding a test tube. Below them, an open book glows under a globe linked to icons for conversation, documents, teamwork and data, beside a laptop and notebook and a team watching a presentation.">
+      </picture>
+      <div class="overlay" aria-hidden="true">
+        <p class="code">ENG 1000</p>
+        <p class="big">English for the Profession</p>
+        <p class="tag">Clear, accurate and caring communication for the workplace</p>
+      </div>
+    </div>
   </div>
   <div class="hero">
     <div class="wrap">
@@ -501,6 +526,11 @@ footer a{color:var(--marigold)}
 
 </main>
 
+<div class="quote"><div class="wrap">
+  <blockquote>Every report, email and handover carries someone’s safety, money or trust. <mark>So say it clearly, say it accurately, and say it with care.</mark></blockquote>
+  <cite>ENG 1000 · English for the Profession</cite>
+</div></div>
+
 <footer>
   <div class="wrap">
     <div>
@@ -541,7 +571,7 @@ footer a{color:var(--marigold)}
 // never over the banner image, and turn themselves off after the Lantern Festival (20 Feb 2027).
 // Preview a phase with ?season=christmas, ?season=newyear, ?season=lunar or ?season=off.
 (function(){
-  var hero=document.querySelector('.hero'); if(!hero)return;
+  var hero=document.querySelector('header .hero:not(.banner)'); if(!hero)return;
   var now=new Date(), y=now.getFullYear(), m=now.getMonth()+1, d=now.getDate(), md=m*100+d;
   var forced=(location.search.match(/[?&]season=(\w+)/)||[])[1];
   var phase=null, greet=null;
