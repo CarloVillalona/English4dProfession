@@ -6,7 +6,7 @@ Each section has two files:
 
 | File | What it tracks |
 |---|---|
-| `Attendance_ENG1000_<section>.xlsx` | Onsite attendance for Weeks 1–18 (☑ / ☐ drop-down) with an automatic Days Present count, plus student ID, course, year level, gender, working email and parent/guardian email |
+| `Attendance_ENG1000_<section>.xlsx` | Onsite attendance for Weeks 1–18 (☑ / ☐ drop-down) with an automatic Days Present count, plus student ID, course, year level, gender and working email |
 | `Submission_Tracker_ENG1000_<section>.xlsx` | Prelim, Midterm and Final sheets listing each module's graded task, the module quizzes and the term exam, with a Pending / In Progress / Submitted drop-down |
 
 | Section | Schedule | Room | Students |
